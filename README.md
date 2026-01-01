@@ -7,7 +7,7 @@
 * **Lecturer:** Muhammad Atif Bin Ramlan
 
 ### Project Background
-This project is a real-time messaging platform built during Lab 10. It utilizes Angular for a responsive UI and Supabase for authentication and real-time database synchronization. Users can sign in, send messages, and see updates instantly without refreshing the page.
+This project is a real-time messaging platform. It utilizes Angular for a responsive UI and Supabase for authentication and real-time database synchronization. Users can sign in, send messages, and see updates instantly without refreshing the page.
 
 ### Discussion
 The primary objective of this assignment was to develop a functional real-time chat application by integrating Angular for the frontend with Supabase as the backend infrastructure. This project highlights a significant shift in modern web development toward "Backend-as-a-Service" (BaaS) models. By leveraging Supabase, I was able to implement powerful database and authentication tools without the need to manually configure a dedicated server. The core of the application relies on integrating Supabase’s PostgreSQL-based real-time capabilities with Angular’s component-driven architecture, resulting in a platform where users can authenticate securely and exchange messages instantaneously across different sessions.
